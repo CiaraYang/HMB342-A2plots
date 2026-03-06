@@ -8,7 +8,7 @@ The main purpose of this project is to summarize the checklist data and generate
 
 ## Files
 
-- `checklist.csv`  
+- `group_checklist.csv`  
   The main dataset used for the analysis. It contains the checklist responses that are summarized and visualized in this project.
 
 - `plot.r`  
